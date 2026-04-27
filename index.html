@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#F7EDE4" />
+
+  <title>Estudio Verbena · Salón boutique de belleza en La Paz</title>
+  <meta name="description" content="Salón boutique en Sopocachi, La Paz. Cuidado del cabello, manicure, faciales y masajes con productos conscientes y atención personalizada." />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_BO" />
+  <meta property="og:title" content="Estudio Verbena · Belleza que respira" />
+  <meta property="og:description" content="Salón boutique en Sopocachi, La Paz. Un espacio íntimo donde el cuidado se vuelve ritual." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1200&q=80&auto=format&fit=crop" />
+  <meta property="og:url" content="https://estudio-verbena.vercel.app" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Estudio Verbena · Belleza que respira" />
+  <meta name="twitter:description" content="Salón boutique en Sopocachi, La Paz." />
+
+  <!-- Favicon SVG inline (data URL) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23C26B4F'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='18' fill='%23F7EDE4' font-style='italic'>v</text></svg>" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ==================== HEADER / NAV ==================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-container">
+      <a href="#inicio" class="brand" aria-label="Estudio Verbena · Inicio">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+            <path d="M16 4C10 4 6 9 6 15c0 7 10 13 10 13s10-6 10-13c0-6-4-11-10-11z" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M16 10c-2 2-2 5 0 7 2-2 2-5 0-7z" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Verbena</span>
+          <span class="brand-sub">estudio</span>
+        </span>
+      </a>
+
+      <nav class="nav-primary" aria-label="Navegación principal">
+        <ul class="nav-list" id="navList">
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <a href="https://wa.me/59171234567?text=Hola%2C%20quiero%20reservar%20una%20cita" class="btn btn-primary nav-cta" target="_blank" rel="noopener">
+        Reservar cita
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navList">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ==================== HERO ==================== -->
+    <section id="inicio" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow"><span class="eyebrow-line"></span> Salón boutique · La Paz</p>
+          <h1 class="hero-title">
+            Belleza<br />
+            que <em>respira</em>.
+          </h1>
+          <p class="hero-lead">
+            Un espacio íntimo en Sopocachi donde el cuidado del cabello, la piel y las manos se vuelve un ritual lento, pensado solo para ti.
+          </p>
+          <div class="hero-actions">
+            <a href="https://wa.me/59171234567?text=Hola%2C%20quiero%20reservar%20una%20cita" class="btn btn-primary" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.4-.1-.6.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.6-1.4-.8-2-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.4-.2.3-.9.9-.9 2.2 0 1.3.9 2.5 1.1 2.7.1.2 1.8 2.7 4.3 3.8.6.3 1.1.4 1.4.5.6.2 1.1.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2-.1-.2-.3-.2-.5-.4zM12 2C6.5 2 2 6.5 2 12c0 1.7.4 3.4 1.3 4.9L2 22l5.3-1.3c1.4.8 3 1.2 4.7 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18c-1.5 0-2.9-.4-4.2-1.1l-.3-.2-3.1.8.8-3-.2-.3C4.4 14.9 4 13.5 4 12c0-4.4 3.6-8 8-8s8 3.6 8 8-3.6 8-8 8z"/></svg>
+              Reservar por WhatsApp
+            </a>
+            <a href="#servicios" class="btn btn-ghost">
+              Ver servicios <span aria-hidden="true">→</span>
+            </a>
+          </div>
+          <div class="hero-meta">
+            <div>
+              <strong>+8 años</strong>
+              <span>de experiencia</span>
+            </div>
+            <div>
+              <strong>4.9 ★</strong>
+              <span>en Google</span>
+            </div>
+            <div>
+              <strong>+1.200</strong>
+              <span>clientas felices</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-main">
+            <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=900&q=80&auto=format&fit=crop" alt="Estilista trabajando con un cliente en un salón boutique de luz cálida" loading="eager" />
+          </div>
+          <div class="hero-image-accent" aria-hidden="true">
+            <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=400&q=80&auto=format&fit=crop" alt="" loading="lazy" />
+          </div>
+          <div class="hero-badge" aria-hidden="true">
+            <span>desde</span>
+            <strong>2018</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Cabello</span><span>·</span>
+          <span>Color</span><span>·</span>
+          <span>Manicure</span><span>·</span>
+          <span>Pedicure spa</span><span>·</span>
+          <span>Faciales</span><span>·</span>
+          <span>Masajes</span><span>·</span>
+          <span>Depilación</span><span>·</span>
+          <span>Cabello</span><span>·</span>
+          <span>Color</span><span>·</span>
+          <span>Manicure</span><span>·</span>
+          <span>Pedicure spa</span><span>·</span>
+          <span>Faciales</span><span>·</span>
+          <span>Masajes</span><span>·</span>
+          <span>Depilación</span><span>·</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== NOSOTROS ==================== -->
+    <section id="nosotros" class="about reveal">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-number">01</span>
+          <h2 class="section-title">Nuestro <em>espacio</em></h2>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <p class="lead">
+              Más que un salón, un refugio. Trabajamos con productos conscientes y un enfoque artesanal en cada visita.
+            </p>
+            <p>
+              Nos tomamos el tiempo de escuchar antes de actuar. Cada clienta recibe un servicio pensado para ella —no recetas estándar—. Nuestra meta es que salgas sintiéndote más tú, no menos.
+            </p>
+            <a href="#servicios" class="link-arrow">Conoce nuestros servicios <span aria-hidden="true">→</span></a>
+          </div>
+
+          <div class="values">
+            <article class="value">
+              <div class="value-icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M16 28C8 28 4 22 4 16 12 16 16 12 16 4c0 8 4 12 12 12 0 6-4 12-12 12z" stroke-linejoin="round"/>
+                  <path d="M16 4v24"/>
+                </svg>
+              </div>
+              <h3>Productos conscientes</h3>
+              <p>Línea profesional libre de sulfatos y parabenos. Veganos cuando es posible.</p>
+            </article>
+
+            <article class="value">
+              <div class="value-icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <circle cx="16" cy="11" r="5"/>
+                  <path d="M6 27c0-5 4.5-9 10-9s10 4 10 9" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <h3>Equipo certificado</h3>
+              <p>Estilistas con más de 8 años de experiencia y formación continua.</p>
+            </article>
+
+            <article class="value">
+              <div class="value-icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M16 27S5 20 5 12.5C5 9 7.5 6 11 6c2 0 4 1 5 3 1-2 3-3 5-3 3.5 0 6 3 6 6.5C27 20 16 27 16 27z" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <h3>Atención dedicada</h3>
+              <p>Consultoría personalizada antes de cada servicio. Sin prisas.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SERVICIOS ==================== -->
+    <section id="servicios" class="services reveal">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-number">02</span>
+          <h2 class="section-title">Servicios y <em>precios</em></h2>
+          <p class="section-sub">Tarifas referenciales. El precio final depende de largo del cabello y producto utilizado.</p>
+        </header>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-card-top">
+              <h3>Corte de cabello</h3>
+              <span class="service-price">desde <strong>80 Bs</strong></span>
+            </div>
+            <p>Diseño según tu rostro, textura y estilo de vida. Incluye lavado y peinado.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card-top">
+              <h3>Color y mechas</h3>
+              <span class="service-price">desde <strong>250 Bs</strong></span>
+            </div>
+            <p>Balayage, mechas californianas, retoque de raíz o color completo.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card-top">
+              <h3>Tratamiento capilar</h3>
+              <span class="service-price">desde <strong>150 Bs</strong></span>
+            </div>
+            <p>Hidratación profunda, botox capilar y reconstrucción de fibra.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card-top">
+              <h3>Manicure</h3>
+              <span class="service-price">desde <strong>60 Bs</strong></span>
+            </div>
+            <p>Tradicional, semipermanente o gel. Diseños personalizados.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card-top">
+              <h3>Pedicure spa</h3>
+              <span class="service-price">desde <strong>100 Bs</strong></span>
+            </div>
+            <p>Exfoliación, mascarilla, masaje relajante y esmaltado.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card-top">
+              <h3>Limpieza facial</h3>
+              <span class="service-price">desde <strong>180 Bs</strong></span>
+            </div>
+            <p>Limpieza profunda con vapor, extracción y mascarilla calmante.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card-top">
+              <h3>Masaje relajante</h3>
+              <span class="service-price">desde <strong>200 Bs</strong></span>
+            </div>
+            <p>Sesión de 60 minutos con aromaterapia incluida.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card-top">
+              <h3>Depilación</h3>
+              <span class="service-price">desde <strong>50 Bs</strong></span>
+            </div>
+            <p>Cera tibia hipoalergénica. Cejas, labio, axilas, piernas, etc.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== GALERÍA ==================== -->
+    <section id="galeria" class="gallery reveal">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-number">03</span>
+          <h2 class="section-title">Nuestro <em>trabajo</em></h2>
+          <p class="section-sub">Algunos momentos del estudio. Toca cualquier imagen para verla en grande.</p>
+        </header>
+
+        <div class="gallery-grid">
+          <button class="gallery-item gallery-item-tall" type="button" data-img="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=1400&q=85&auto=format&fit=crop" aria-label="Ampliar imagen: cliente sonriendo después de un corte">
+            <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=600&q=80&auto=format&fit=crop" alt="Clienta sonriendo después de un corte de cabello" loading="lazy" />
+          </button>
+          <button class="gallery-item" type="button" data-img="https://images.unsplash.com/photo-1522335789203-aaa2f24a4f81?w=1400&q=85&auto=format&fit=crop" aria-label="Ampliar imagen: detalle de manicure con esmalte nude">
+            <img src="https://images.unsplash.com/photo-1522335789203-aaa2f24a4f81?w=600&q=80&auto=format&fit=crop" alt="Detalle de manicure con tono nude" loading="lazy" />
+          </button>
+          <button class="gallery-item" type="button" data-img="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?w=1400&q=85&auto=format&fit=crop" aria-label="Ampliar imagen: productos profesionales de cuidado capilar">
+            <img src="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?w=600&q=80&auto=format&fit=crop" alt="Productos profesionales en repisa de madera" loading="lazy" />
+          </button>
+          <button class="gallery-item gallery-item-wide" type="button" data-img="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=1600&q=85&auto=format&fit=crop" aria-label="Ampliar imagen: interior cálido del salón">
+            <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=900&q=80&auto=format&fit=crop" alt="Interior del salón con luz cálida y plantas" loading="lazy" />
+          </button>
+          <button class="gallery-item" type="button" data-img="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=1400&q=85&auto=format&fit=crop" aria-label="Ampliar imagen: aplicación de mascarilla facial">
+            <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=600&q=80&auto=format&fit=crop" alt="Aplicación de mascarilla facial" loading="lazy" />
+          </button>
+          <button class="gallery-item gallery-item-tall" type="button" data-img="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=1400&q=85&auto=format&fit=crop" aria-label="Ampliar imagen: balayage rubio sobre cabello castaño">
+            <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=600&q=80&auto=format&fit=crop" alt="Cabello con balayage rubio" loading="lazy" />
+          </button>
+          <button class="gallery-item" type="button" data-img="https://images.unsplash.com/photo-1503236823255-94609f598e71?w=1400&q=85&auto=format&fit=crop" aria-label="Ampliar imagen: detalle de tijeras y peines">
+            <img src="https://images.unsplash.com/photo-1503236823255-94609f598e71?w=600&q=80&auto=format&fit=crop" alt="Herramientas de estilismo sobre mesa" loading="lazy" />
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TESTIMONIOS ==================== -->
+    <section class="testimonials reveal">
+      <div class="container">
+        <header class="section-header section-header-center">
+          <h2 class="section-title">Lo que dicen<br />nuestras <em>clientas</em></h2>
+        </header>
+
+        <div class="testimonials-grid">
+          <article class="testimonial">
+            <div class="stars" aria-label="Calificación: 5 de 5 estrellas">
+              <span aria-hidden="true">★★★★★</span>
+            </div>
+            <blockquote>
+              <p>“Es el único salón al que vuelvo. Se toman su tiempo, escuchan y el resultado siempre supera lo que esperaba. Salgo sintiéndome cuidada.”</p>
+            </blockquote>
+            <footer>
+              <strong>Camila Rojas</strong>
+              <span>Cliente desde 2021</span>
+            </footer>
+          </article>
+
+          <article class="testimonial">
+            <div class="stars" aria-label="Calificación: 5 de 5 estrellas">
+              <span aria-hidden="true">★★★★★</span>
+            </div>
+            <blockquote>
+              <p>“Encontré por fin un lugar donde me asesoran de verdad sobre el color de mi cabello. Fernanda es una crack y el espacio es precioso.”</p>
+            </blockquote>
+            <footer>
+              <strong>Daniela Mamani</strong>
+              <span>Arquitecta</span>
+            </footer>
+          </article>
+
+          <article class="testimonial">
+            <div class="stars" aria-label="Calificación: 5 de 5 estrellas">
+              <span aria-hidden="true">★★★★★</span>
+            </div>
+            <blockquote>
+              <p>“Me regalé un día completo: facial, masaje y manicure. Sin duda repetiré. La atención es de otro nivel.”</p>
+            </blockquote>
+            <footer>
+              <strong>Lucía Vargas</strong>
+              <span>Comunicadora</span>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACTO ==================== -->
+    <section id="contacto" class="contact reveal">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-number">04</span>
+          <h2 class="section-title">Visítanos o <em>reserva</em></h2>
+          <p class="section-sub">Estamos en pleno Sopocachi. Te respondemos por WhatsApp en menos de una hora durante el horario de atención.</p>
+        </header>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+
+            <div class="info-block">
+              <h3>Horarios</h3>
+              <ul class="hours">
+                <li><span>Lunes a Viernes</span><span>9:00 — 19:00</span></li>
+                <li><span>Sábados</span><span>9:00 — 17:00</span></li>
+                <li><span>Domingos</span><span>cerrado</span></li>
+              </ul>
+            </div>
+
+            <div class="info-block">
+              <h3>Dirección</h3>
+              <p>Calle Sagárnaga 234<br />Sopocachi · La Paz, Bolivia</p>
+              <a href="https://maps.google.com/?q=Sopocachi+La+Paz+Bolivia" class="link-arrow" target="_blank" rel="noopener">Cómo llegar <span aria-hidden="true">→</span></a>
+            </div>
+
+            <div class="info-block">
+              <h3>Contacto directo</h3>
+              <ul class="contact-list">
+                <li><a href="tel:+59171234567">+591 7123 4567</a></li>
+                <li><a href="mailto:hola@estudioverbena.com">hola@estudioverbena.com</a></li>
+              </ul>
+            </div>
+
+            <div class="info-block">
+              <h3>Síguenos</h3>
+              <div class="socials">
+                <a href="#" aria-label="Instagram de Estudio Verbena" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+                </a>
+                <a href="#" aria-label="Facebook de Estudio Verbena" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 7h3V3h-3a4 4 0 0 0-4 4v3H7v4h3v7h4v-7h3l1-4h-4V8c0-.6.4-1 1-1z" stroke-linejoin="round"/></svg>
+                </a>
+                <a href="#" aria-label="TikTok de Estudio Verbena" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 3v12a3 3 0 1 1-3-3M14 3c0 3 2 5 5 5M14 3h0" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+                <a href="https://wa.me/59171234567" aria-label="WhatsApp de Estudio Verbena" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 12a9 9 0 1 1-3.6-7.2L21 3l-1.4 4.4A9 9 0 0 1 21 12z" stroke-linejoin="round"/><path d="M8 11c.5 2 2 3.5 4 4l1.5-1.2 2.5 1c-.3 1.3-1.5 2.2-3 2.2A6 6 0 0 1 7 11c0-1.5.9-2.7 2.2-3l1 2.5L8 11z" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="contact-map">
+            <iframe
+              src="https://www.openstreetmap.org/export/embed.html?bbox=-68.137%2C-16.515%2C-68.115%2C-16.500&amp;layer=mapnik&amp;marker=-16.5075%2C-68.1257"
+              title="Ubicación del Estudio Verbena en Sopocachi, La Paz"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+            <a class="map-link" href="https://www.openstreetmap.org/?mlat=-16.5075&mlon=-68.1257#map=17/-16.5075/-68.1257" target="_blank" rel="noopener">Ver mapa más grande →</a>
+          </div>
+        </div>
+
+        <!-- Formulario -->
+        <div class="reservation">
+          <div class="reservation-intro">
+            <h3>O reserva tu cita por aquí</h3>
+            <p>Completa el formulario y te confirmamos por WhatsApp en menos de una hora.</p>
+          </div>
+
+          <form id="reservationForm" class="reservation-form" novalidate>
+            <div class="form-row">
+              <label class="field">
+                <span class="field-label">Nombre completo *</span>
+                <input type="text" name="name" required minlength="2" autocomplete="name" />
+                <span class="field-error" aria-live="polite"></span>
+              </label>
+              <label class="field">
+                <span class="field-label">WhatsApp / teléfono *</span>
+                <input type="tel" name="phone" required minlength="7" autocomplete="tel" inputmode="tel" />
+                <span class="field-error" aria-live="polite"></span>
+              </label>
+            </div>
+
+            <div class="form-row">
+              <label class="field">
+                <span class="field-label">Email (opcional)</span>
+                <input type="email" name="email" autocomplete="email" />
+                <span class="field-error" aria-live="polite"></span>
+              </label>
+              <label class="field">
+                <span class="field-label">Servicio de interés</span>
+                <select name="service">
+                  <option value="">Selecciona un servicio</option>
+                  <option>Corte de cabello</option>
+                  <option>Color y mechas</option>
+                  <option>Tratamiento capilar</option>
+                  <option>Manicure</option>
+                  <option>Pedicure spa</option>
+                  <option>Limpieza facial</option>
+                  <option>Masaje relajante</option>
+                  <option>Depilación</option>
+                  <option>Otro / no estoy segura</option>
+                </select>
+              </label>
+            </div>
+
+            <label class="field">
+              <span class="field-label">Cuéntanos qué buscas</span>
+              <textarea name="message" rows="4" placeholder="Por ejemplo: corte y balayage para evento el sábado..."></textarea>
+            </label>
+
+            <button type="submit" class="btn btn-primary btn-lg">
+              Enviar solicitud
+              <span aria-hidden="true">→</span>
+            </button>
+
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <span class="footer-logo">Verbena</span>
+          <p>Belleza que respira.<br />Sopocachi · La Paz · Bolivia</p>
+        </div>
+        <nav class="footer-nav" aria-label="Navegación del pie">
+          <h4>Navega</h4>
+          <ul>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+        <div class="footer-contact">
+          <h4>Visítanos</h4>
+          <ul>
+            <li>Calle Sagárnaga 234</li>
+            <li>Lun–Vie · 9:00 – 19:00</li>
+            <li>Sáb · 9:00 – 17:00</li>
+            <li><a href="tel:+59171234567">+591 7123 4567</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="footerYear">2026</span> Estudio Verbena · Todos los derechos reservados</p>
+        <p class="footer-credit">Demo del Plan Comercial</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== WHATSAPP FLOAT ==================== -->
+  <a href="https://wa.me/59171234567?text=Hola%2C%20vi%20su%20p%C3%A1gina%20y%20quiero%20reservar%20una%20cita" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chatear por WhatsApp">
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.4-.1-.6.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.6-1.4-.8-2-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.4-.2.3-.9.9-.9 2.2 0 1.3.9 2.5 1.1 2.7.1.2 1.8 2.7 4.3 3.8.6.3 1.1.4 1.4.5.6.2 1.1.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2-.1-.2-.3-.2-.5-.4zM12 2C6.5 2 2 6.5 2 12c0 1.7.4 3.4 1.3 4.9L2 22l5.3-1.3c1.4.8 3 1.2 4.7 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18c-1.5 0-2.9-.4-4.2-1.1l-.3-.2-3.1.8.8-3-.2-.3C4.4 14.9 4 13.5 4 12c0-4.4 3.6-8 8-8s8 3.6 8 8-3.6 8-8 8z"/></svg>
+  </a>
+
+  <!-- ==================== LIGHTBOX ==================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-label="Imagen ampliada" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar imagen ampliada">×</button>
+    <img id="lightboxImg" src="" alt="" />
+  </div>
+
+  <!-- ==================== SCROLL PROGRESS ==================== -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
